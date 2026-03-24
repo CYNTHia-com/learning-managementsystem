@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>LMS System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="toast" class="toast"></div>
+    <header>
+      <h1>LMS Platform</h1>
+      <p>Manage your tasks efficiently</p>
+    </header>
+
+    <div class="form-container">
+      <div class="input-group">
+        <label for="name">Task Name</label>
+        <input type="text" id="name" placeholder="Complete Assignment">
+      </div>
+      <div class="input-row">
+        <div class="input-group">
+          <label for="starting">Start Time</label>
+          <input type="time" id="starting">
+        </div>
+        <div class="input-group">
+          <label for="ending">End Time</label>
+          <input type="time" id="ending">
+        </div>
+      </div>
+      <button onclick="addTask()" id="addBtn" class="btn-primary">Add Task</button>
+    </div>
+
+    <div class="tasks-section">
+      <h2>Your Tasks</h2>
+      <div class="input-group" style="margin-bottom: 16px;">
+        <input type="text" id="searchInput" placeholder="Search tasks by name..." oninput="displaytask()">
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="class.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
